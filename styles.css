@@ -9,7 +9,7 @@
   --muted:     #6B7060;
   --rule:      rgba(44, 58, 30, .12);
 
-  --ff-serif: 'Playfair Display', Georgia, serif;
+  --ff-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
   --ff-sans:  'Inter', system-ui, sans-serif;
   --max: 1160px;
   --pad: clamp(1.25rem, 5vw, 3rem);
